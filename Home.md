@@ -1,0 +1,1 @@
+Hello and welcome this repo is for storing my CSCI-380 Interface Development Project. The project required creating and developing an interface for a made up app. The APP I made up was called Bark In The Park. The app was for making valuable connections at the dog park.
